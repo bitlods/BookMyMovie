@@ -1,0 +1,44 @@
+server:
+  port: 8080
+
+master:
+  user:
+    name: 
+    email: 
+    password: 
+    phoneNo: 
+    location: 
+    gender:
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/BookMy_Movie?createDatabaseIfNotExist=true
+    username: root
+    password: 
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: 
+    password: 
+    properties:
+      mail:
+        smtp:
+          starttls:
+            enable: true
+          auth: true
+
+  security:
+    user:
+      name: 
+      password: 
+
+logging:
+  level:
+    org.springframework.security: DEBUG
